@@ -1,0 +1,36 @@
+{
+  "course": "Python for Data Science",
+  "version": "2.0",
+  "phases": [
+    {
+      "id": 1,
+      "title": "Python Fundamentals",
+      "topics": [
+        "Variables",
+        "Operators",
+        "Data Structures",
+        "OOP"
+      ],
+      "duration_weeks": 4,
+      "project": "Student Grade Tracker"
+    },
+    {
+      "id": 2,
+      "title": "Data Handling",
+      "topics": [
+        "CSV",
+        "JSON",
+        "Excel",
+        "os/sys",
+        "datetime",
+        "Jupyter"
+      ],
+      "duration_weeks": 3,
+      "project": "Data Pipeline Builder"
+    }
+  ],
+  "prerequisites": [
+    "Basic computer literacy"
+  ],
+  "active": true
+}

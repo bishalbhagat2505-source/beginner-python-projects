@@ -1,32 +1,21 @@
 # Beginner Python Projects
 
-A collection of small Python projects I built while learning programming. These projects helped me practise writing functions, using loops and conditionals, handling user input and working with Python modules.
+A collection of small projects for practising Python. It includes basic exercises, three investing notebooks and a couple of short games.
 
 ## Projects
 
-| Project | Description |
-|---|---|
-| [Blackjack Game](./Blackjack_Game/) | A terminal-based Blackjack game using classes, objects and basic game logic |
-| [Rock Paper Scissors](./Rock_Paper_Scissor/) | A simple player-versus-computer game with random choices and replay |
+- `Python_Fundamentals/` — Python basics and working with files and tables
+- `Fintech_Projects/` — equal-weight, value and dividend investing examples
+- `Blackjack_Game/` and `Rock_Paper_Scissor/` — small console games
 
-## How to run
+The investing notebooks use the ticker list in `Fintech_Projects/dataset/` and fetch recent prices from Yahoo Finance. An internet connection is needed for those cells.
 
-1. Clone this repository.
-2. Open the project folder in your terminal or Python IDE.
-3. Run the relevant Python file.
+## Run
 
-For example:
+Use Python 3.12. Install the packages with:
 
 ```bash
-python Blackjack_Game/Black_jack.py
+python -m pip install -r requirements.txt
 ```
 
-## What I practise here
-
-- Python basics, functions and control flow
-- Classes and objects
-- User input and input validation
-- The `random` module
-- Breaking small problems into steps
-
-I'll add more small projects as I build them.
+Open a notebook and run its cells from top to bottom. Set the working folder to the project folder so its relative data paths work.
