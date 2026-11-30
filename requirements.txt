@@ -1,8 +1,13 @@
 numpy
 pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+requests
+beautifulsoup4
 openpyxl
+ipykernel
+jupyter
 word2number
 yfinance
-jupyter
-scipy
-

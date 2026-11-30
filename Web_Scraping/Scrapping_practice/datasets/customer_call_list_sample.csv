@@ -1,0 +1,7 @@
+CustomerID,First_Name,Last_Name,Phone_Number,Paying Customer,Do_Not_Contact,Not_Useful_Column,Address
+1001,Sample,Person A,0000000000,Yes,No,remove,"Sample Street,Demo City,000000"
+1002,Sample,Person B,1111111111,No,No,remove,"Example Road,Demo City,000000"
+1003,Sample,Person C,2222222222,Yes,Yes,remove,"Test Avenue,Demo City,000000"
+1004,Sample,Person D,,No,No,remove,"Training Lane,Demo City,000000"
+1005,Sample,Person E,3333333333,Yes,No,remove,"Mock Street,Demo City,000000"
+1005,Sample,Person E,3333333333,Yes,No,remove,"Mock Street,Demo City,000000"
